@@ -1,0 +1,12 @@
+LOG ANALYSIS REPORT
+Date: 2026-12-14
+Time: 19:10:21
+Log file analyzed: logs/sample.log
+Total errors: 3.
+Total warnings: 2.
+Total info messages: 3.
+Most frequent errors:
+      1 2026-10-29 08:06:15 ERROR Database connection failed
+      1 2026-10-29 08:10:45 ERROR Database connection failed
+      1 2026-10-29 08:15:10 ERROR Permission denied
+Analysis completed succesfully.
